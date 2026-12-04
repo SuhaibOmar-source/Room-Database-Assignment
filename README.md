@@ -130,7 +130,7 @@ The APK is generated at `app/build/outputs/apk/debug/app-debug.apk`.
 
 ## Author
 
-**Mohammed Alhams** — 120240001
+**Suhaib Obaid** — 120232807
 
 Mobile Application Development — Assignment 1
 
