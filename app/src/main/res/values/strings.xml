@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Assignment_1</string>
+    <string name="fab_add_description">Add</string>
+    <string name="card_delete_description">Delete</string>
+    <string name="card_edit_description">Edit</string>
+    <string name="card_name_placeholder">Name</string>
+    <string name="card_price_placeholder">Price</string>
+    <string name="card_description_placeholder">Description</string>
+    <string name="card_distance_placeholder">xx m</string>
+    <string name="menu_title">Menu</string>
+    <string name="add_recipe_title">Add New Recipe</string>
+    <string name="btn_meal_image">Meal Image</string>
+    <string name="hint_meal_name">Meal Name</string>
+    <string name="hint_price">Price</string>
+    <string name="hint_description">Description</string>
+    <string name="hint_prep_time">Preparation Time</string>
+    <string name="btn_save">Save</string>
+    <string name="edit_recipe_title">Edit Recipe</string>
+    <string name="cancel">Cancel</string>
+</resources>
